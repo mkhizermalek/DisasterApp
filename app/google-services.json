@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252025146760",
+    "project_id": "fypprojectfordisasters",
+    "storage_bucket": "fypprojectfordisasters.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252025146760:android:0161fe124c8e2cbacffe3d",
+        "android_client_info": {
+          "package_name": "com.example.fypproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW9NlBKPHE9sYhddKUvWt-cbkXDRoME64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

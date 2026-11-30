@@ -1,0 +1,11 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="-20°C Extremely dangerous\n-19 to -10°C Extremely cold\n-9 to -1°C Very cold\n0 to 9°C Cold\n10 to 19°C Cool\n20 to 29°C Moderate\n30 to 39°C Warm\n40 to 49°C Hot\n50 to 59°C Very Hot"
+        android:padding="20dp"
+        android:textSize="30sp"/>
+</RelativeLayout>

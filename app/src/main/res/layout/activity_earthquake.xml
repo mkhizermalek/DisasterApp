@@ -1,0 +1,243 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginTop="84dp">
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20dp"
+        android:text="Earthquake alerts"
+        android:textSize="26sp"
+        android:textStyle="bold"
+android:padding="10dp"
+        />
+</LinearLayout>
+
+        <Switch
+            android:id="@+id/switchAlerts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Earthquake alerts"
+            android:padding="20dp"
+            android:checked="true"
+            android:background="@color/material_dynamic_primary95"
+            />
+
+        <TextView
+            android:layout_width="385dp"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp"
+            android:text="How it works"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+
+    >
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:src="@drawable/baseline_warning_amber_24"
+        android:paddingTop="8dp"
+
+
+        />
+
+
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="When an earthquake is detected nearby, "
+            android:paddingLeft="10dp"
+            android:textSize="17sp"
+        />
+</LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" you'll get an alert with the estimated magnitude and distance."
+            android:paddingTop="8dp"
+            android:paddingLeft="25dp"
+            />
+
+
+
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/Weather"
+                android:layout_width="274dp"
+                android:layout_height="323dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="6dp"
+                android:layout_gravity="center"
+
+
+                >
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="341dp"
+                    android:orientation="vertical"
+                    >
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="35dp"
+                            android:layout_height="46dp"
+                            android:layout_gravity="left"
+                            android:paddingTop="8dp"
+                            android:src="@drawable/info" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="10dp"
+                            android:paddingBottom="12dp"
+                            android:text="Android uses your approximate location to send info about nearby earthquakes of magnitude 4.5 and above. Earthquakes are detected by ShakeAlert® (CA, OR and WA) and by Android (all other locations)." />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingBottom="8dp"
+                        android:text="Bear in mind:"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="35dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="4dp"
+                        android:paddingBottom="12dp"
+                        android:text="
+• Earthquake alerts are not supported in all areas\n
+• Not all earthquakes can be detected\n
+• Magnitude and shaking intensity estimates may have errors\n
+• You may receive an alert before, during or after shaking begins"
+                        android:textSize="12dp"
+                        android:layout_marginLeft="35dp"
+                        />
+
+                    <TextView
+                        android:id="@+id/txtMoreInfo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Find out more about earthquake alerts"
+                        android:textColor="#1A73E8"
+                        android:layout_marginLeft="35dp"
+                        android:textStyle="bold"
+                        android:textSize="12dp"
+
+                        />
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+
+        <!-- See Demo Section -->
+        <LinearLayout
+            android:id="@+id/layoutSeeDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/outline_build_24"
+                android:paddingTop="8dp"
+
+
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="See a demo"
+                android:paddingTop="8dp"
+                android:textSize="16sp"
+                android:id="@+id/seeDemo"
+                android:paddingLeft="10dp"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/Learn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            >
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/outline_build_24"
+                android:paddingTop="8dp"
+
+
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Learn Earthquake Safety Tips"
+                android:paddingTop="8dp"
+                android:textSize="16sp"
+                android:id="@+id/txtLearn"
+                android:paddingLeft="10dp"/>
+        </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Waiting"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        >
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Waiting for movement..."
+            android:textColor="#898989"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

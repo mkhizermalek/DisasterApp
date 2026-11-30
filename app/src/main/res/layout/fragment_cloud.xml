@@ -1,0 +1,11 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="High:\nCirrus - Sunny weather\nCirrostratus - Cloudiness\nCirrocumulus - Cloudiness\n\nMedium:\nAltostratus - Slightly cloudy\nAltocumulus - Slightly cloudy\n\nLow:\nStratus - Fog or rain\nStratocumulus - Rain\nNimbostratus - Heavy rain\n\nDense:\nCumulus - Variable cloudy\nCumulonimbus - Thunderstorm"
+        android:padding="16dp"
+        android:textSize="30sp"/>
+</RelativeLayout>

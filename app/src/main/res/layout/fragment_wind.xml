@@ -1,0 +1,11 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 Calm\n1 Light Air\n2 Light Breeze\n3 Gentle Breeze\n4 Moderate Breeze\n5 Fresh Breeze\n6 Strong Breeze\n7 Near Gale\n8 Gale"
+        android:padding="20dp"
+        android:textSize="40sp"/>
+</RelativeLayout>
